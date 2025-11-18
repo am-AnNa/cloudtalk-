@@ -1,0 +1,30 @@
+:root{
+  --bg:#0f1115;
+  --card:#121417;
+  --muted:#9aa0a6;
+  --accent:#4fc3f7;
+  --system:#f0c94f; /* yellow for system messages */
+  --text:#e6eef3;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Arial;color:var(--text);background:linear-gradient(180deg,#0b0d0f,#0f1115)}
+#app{display:flex;min-height:100vh;align-items:center;justify-content:center;padding:20px}
+.card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.6);width:360px;max-width:95%}
+.hidden{display:none}
+h2{margin:0 0 12px 0;font-weight:600}
+input{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:var(--text);outline:none}
+button{padding:8px 12px;border-radius:8px;border:none;background:var(--accent);color:#031018;cursor:pointer;font-weight:600}
+.muted{color:var(--muted);font-size:13px;margin-top:8px}
+.row{display:flex;gap:8px;align-items:center;justify-content:center}
+.chat-card{width:720px;max-width:95%;padding:12px}
+.messages{height:480px;overflow:auto;padding:12px;border-radius:8px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));border:1px solid rgba(255,255,255,0.02)}
+.msg{margin:6px 0;padding:8px;border-radius:8px;display:inline-block;max-width:85%}
+.msg .author{font-weight:700;margin-right:8px}
+.msg.system{color:#111;border-radius:6px;background:rgba(255,255,255,0.02);padding:8px}
+.system-bubble{color:var(--system);font-weight:700}
+.controls{display:flex;gap:8px;margin-top:10px}
+.file-row{display:flex;gap:8px;margin-top:10px;align-items:center}
+.file-row input[type=file]{flex:1}
+.author-dot{width:10px;height:10px;border-radius:999px;display:inline-block;margin-right:8px;vertical-align:middle}
+.small{font-size:12px;color:var(--muted);margin-left:8px}

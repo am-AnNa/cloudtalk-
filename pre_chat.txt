@@ -1,0 +1,150 @@
+{"type":"system","message":"Anshul joined the chat","timestamp":1763470997728,"system":true}
+{"type":"msg","name":"Anshul","color":"#9c27b0","message":"hello world","timestamp":1763471002760}
+{"type":"system","message":"aditi joined the chat","timestamp":1763471030780,"system":true}
+{"type":"msg","name":"aditi","color":"#e91e63","message":"hello anshul how are you","timestamp":1763471061380}
+{"type":"msg","name":"Anshul","color":"#9c27b0","message":"i am fine how about you","timestamp":1763471078009}
+{"type":"msg","name":"aditi","color":"#e91e63","message":"i am good i want to say something to you","timestamp":1763471096040}
+{"type":"msg","name":"Anshul","color":"#9c27b0","message":"what is it","timestamp":1763471102868}
+{"type":"msg","name":"aditi","color":"#e91e63","message":"I Love you","timestamp":1763471114468}
+{"type":"msg","name":"Anshul","color":"#9c27b0","message":"i... i love you too","timestamp":1763471122161}
+{"type":"file","name":"Anshul","filename":"me.jpg","storedName":"1763471146367-me.jpg","url":"/uploads/1763471146367-me.jpg","timestamp":1763471146399,"system":true}
+{"type":"system","message":"aditi left the chat","timestamp":1763471246419,"system":true}
+{"type":"system","message":"Anshul left the chat","timestamp":1763471246422,"system":true}
+{"type":"system","message":"Anshul joined the chat","timestamp":1763471424625,"system":true}
+{"type":"system","message":"Anshul joined the chat","timestamp":1763471683749,"system":true}
+{"type":"system","message":"Anshul ka baap joined the chat","timestamp":1763471715886,"system":true}
+{"type":"msg","name":"Anshul","color":"#ff5722","message":"sale teri mkc","timestamp":1763471723871}
+{"type":"msg","name":"Anshul ka baap","color":"#4caf50","message":"Hlo beta","timestamp":1763471724747}
+{"type":"msg","name":"Anshul","color":"#ff5722","message":"bsdk","timestamp":1763471729832}
+{"type":"msg","name":"Anshul","color":"#ff5722","message":"naam change kkr","timestamp":1763471734599}
+{"type":"msg","name":"Anshul ka baap","color":"#4caf50","message":"Kya hua beta?","timestamp":1763471753607}
+{"type":"msg","name":"Anshul","color":"#ff5722","message":"devansh beta tu h na","timestamp":1763471761244}
+{"type":"msg","name":"Anshul ka baap","color":"#4caf50","message":"Aree apne baap ka naam yaad hai whaa whaa","timestamp":1763471788502}
+{"type":"msg","name":"Anshul","color":"#ff5722","message":"rukja abhi batata hu terko","timestamp":1763471802377}
+{"type":"system","message":"Anshul left the chat","timestamp":1763471809044,"system":true}
+{"type":"system","message":"devansh ka baap joined the chat","timestamp":1763471816735,"system":true}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"or beta","timestamp":1763471822284}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"devansh bohot masti ari aapko","timestamp":1763471832475}
+{"type":"msg","name":"Anshul ka baap","color":"#4caf50","message":"Batao beta apko kuch ni bola jab aapne laptop mei chai gera deee","timestamp":1763471841828}
+{"type":"msg","name":"Anshul ka baap","color":"#4caf50","message":"😂😂😂","timestamp":1763471857817}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"are bc emoji wala code to maine dala hi nhi tha","timestamp":1763471872278}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"ye kaise are fir","timestamp":1763471878355}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"sun na jara kuch photo phato daliyo","timestamp":1763471890455}
+{"type":"msg","name":"Anshul ka baap","color":"#4caf50","message":"Ok now everything seems well ok","timestamp":1763471913553}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"abe media file daal kuch","timestamp":1763471926046}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"test karna h kaam kar bhi ri ya nahi","timestamp":1763471938604}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"hlo kaha mar gya","timestamp":1763472023382}
+{"type":"msg","name":"Anshul ka baap","color":"#4caf50","message":"Ni hora upload","timestamp":1763472045513}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"wth","timestamp":1763472050695}
+{"type":"system","message":"Aman Kumar joined the chat","timestamp":1763472053480,"system":true}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"photo daal simple si","timestamp":1763472056864}
+{"type":"system","message":"jeevan joined the chat","timestamp":1763472057285,"system":true}
+{"type":"msg","name":"jeevan","color":"#ff5722","message":"dsaklfja","timestamp":1763472063444}
+{"type":"msg","name":"Aman Kumar","color":"#03a9f4","message":"hii","timestamp":1763472063769}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"are bhaiyo welcome","timestamp":1763472064073}
+{"type":"msg","name":"jeevan","color":"#ff5722","message":"oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo","timestamp":1763472085859}
+{"type":"msg","name":"Aman Kumar","color":"#03a9f4","message":"devansh ka baap","timestamp":1763472089840}
+{"type":"msg","name":"jeevan","color":"#ff5722","message":"hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh","timestamp":1763472093572}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"pahele ye batao tum sabko purnai chats dikh ri h na","timestamp":1763472098498}
+{"type":"file","name":"Anshul ka baap","filename":"IMG-20251114-WA0001.jpg","storedName":"1763472099455-IMG-20251114-WA0001.jpg","url":"/uploads/1763472099455-IMG-20251114-WA0001.jpg","timestamp":1763472099460,"system":true}
+{"type":"msg","name":"jeevan","color":"#ff5722","message":"han","timestamp":1763472119340}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"beta bakchodi nhi","timestamp":1763472120882}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"ye image sabko dikh ri h na","timestamp":1763472128954}
+{"type":"msg","name":"Anshul ka baap","color":"#4caf50","message":"Hahah","timestamp":1763472144058}
+{"type":"msg","name":"jeevan","color":"#ff5722","message":"han","timestamp":1763472146080}
+{"type":"msg","name":"Aman Kumar","color":"#03a9f4","message":"haan bhai dikh rha hai","timestamp":1763472154918}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"to theek h ye","timestamp":1763472158421}
+{"type":"msg","name":"Anshul ka baap","color":"#4caf50","message":"Anshul ki chaddi gili hogi awesome","timestamp":1763472168729}
+{"type":"msg","name":"jeevan","color":"#ff5722","message":"vooooooooooooooooo","timestamp":1763472177227}
+{"type":"msg","name":"Aman Kumar","color":"#03a9f4","message":"han photo bhi dikh rhe hai","timestamp":1763472190275}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"m video daalne ki kosis karta hu","timestamp":1763472206621}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"devansh ki marte hue wali vedio hi daal deta hu","timestamp":1763472223715}
+{"type":"msg","name":"Aman Kumar","color":"#03a9f4","message":"hi","timestamp":1763472235041}
+{"type":"msg","name":"Anshul ka baap","color":"#4caf50","message":"Aur mei tere chaddi gili hoti viii👽👽👽","timestamp":1763472242406}
+{"type":"file","name":"Aman Kumar","filename":"Screenshot 2025-03-14 014223.png","storedName":"1763472275583-Screenshot_2025-03-14_014223.png","url":"/uploads/1763472275583-Screenshot_2025-03-14_014223.png","timestamp":1763472275872,"system":true}
+{"type":"file","name":"Aman Kumar","filename":"Screenshot 2025-03-14 014223.png","storedName":"1763472279799-Screenshot_2025-03-14_014223.png","url":"/uploads/1763472279799-Screenshot_2025-03-14_014223.png","timestamp":1763472280041,"system":true}
+{"type":"file","name":"Aman Kumar","filename":"Screenshot 2025-03-14 014223.png","storedName":"1763472289063-Screenshot_2025-03-14_014223.png","url":"/uploads/1763472289063-Screenshot_2025-03-14_014223.png","timestamp":1763472289300,"system":true}
+{"type":"msg","name":"Aman Kumar","color":"#03a9f4","message":"ab batao dikh brha hai","timestamp":1763472294947}
+{"type":"file","name":"Aman Kumar","filename":"Screenshot 2025-03-14 014223.png","storedName":"1763472301690-Screenshot_2025-03-14_014223.png","url":"/uploads/1763472301690-Screenshot_2025-03-14_014223.png","timestamp":1763472301956,"system":true}
+{"type":"system","message":"Aman Kumar left the chat","timestamp":1763472302071,"system":true}
+{"type":"msg","name":"Anshul ka baap","color":"#4caf50","message":"Hn  dikh ri hai anshul ki gf photo mei","timestamp":1763472348705}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"are yrr video ni jaa pari","timestamp":1763472406952}
+{"type":"file","name":"Anshul ka baap","filename":"IMG_20251114_102022.jpg","storedName":"1763472408068-IMG_20251114_102022.jpg","url":"/uploads/1763472408068-IMG_20251114_102022.jpg","timestamp":1763472408350,"system":true}
+{"type":"msg","name":"Anshul ka baap","color":"#4caf50","message":"Koi na","timestamp":1763472437106}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"ok to theek h na","timestamp":1763472453032}
+{"type":"msg","name":"jeevan","color":"#ff5722","message":"🤣🤣🤣🤣👌👌👌👌👌(❁´◡`❁)—£¥MicrosoftWindows.Client.CBS_cw5n1h2txyewy!InputApp/KatesmonetYuckGIF.gif","timestamp":1763472464529}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"kya h ye","timestamp":1763472484292}
+{"type":"file","name":"Anshul ka baap","filename":"IMG_20251114_102022.jpg","storedName":"1763472489645-IMG_20251114_102022.jpg","url":"/uploads/1763472489645-IMG_20251114_102022.jpg","timestamp":1763472489896,"system":true}
+{"type":"msg","name":"jeevan","color":"#ff5722","message":"gif tha","timestamp":1763472496378}
+{"type":"msg","name":"Anshul ka baap","color":"#4caf50","message":"Hn si hai bs tere anshul ki vdo chaddi gili hote ve ni bhej paya","timestamp":1763472507616}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"hmm path ara bus uska","timestamp":1763472512060}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"theek h na","timestamp":1763472519538}
+{"type":"msg","name":"Anshul ka baap","color":"#4caf50","message":"Hn","timestamp":1763472533502}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"agar tum logo ko kuch changes karne h to apna git hub de dunga","timestamp":1763472542891}
+{"type":"msg","name":"Anshul ka baap","color":"#4caf50","message":"Ok","timestamp":1763472563907}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"theek h","timestamp":1763472566679}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"chalo fir","timestamp":1763472570487}
+{"type":"file","name":"Anshul ka baap","filename":"IMG_20251114_102022.jpg","storedName":"1763472571216-IMG_20251114_102022.jpg","url":"/uploads/1763472571216-IMG_20251114_102022.jpg","timestamp":1763472571503,"system":true}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"ek last cheez","timestamp":1763472575920}
+{"type":"file","name":"devansh ka baap","filename":"Far Cry 3 2025.09.09 - 20.46.25.06.DVR - Trim.mp4","storedName":"1763472577455-Far_Cry_3_2025.09.09_-_20.46.25.06.DVR_-_Trim.mp4","url":"/uploads/1763472577455-Far_Cry_3_2025.09.09_-_20.46.25.06.DVR_-_Trim.mp4","timestamp":1763472578905,"system":true}
+{"type":"msg","name":"devansh ka baap","color":"#00bcd4","message":"wtf dude video bhi jaa ri h","timestamp":1763472593400}
+{"type":"msg","name":"Anshul ka baap","color":"#4caf50","message":"Hn","timestamp":1763472618658}
+{"type":"msg","name":"jeevan","color":"#ff5722","message":"wwwwwwwwwwwwwwwwwwwwwwttttttttttttttttttttttttttttttttttttfffffffffffffffffffffffffffffffffffffffffffffffffffff","timestamp":1763472647795}
+{"type":"msg","name":"jeevan","color":"#ff5722","message":"👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌👌","timestamp":1763472686221}
+{"type":"system","message":"Anshul ka baap left the chat","timestamp":1763472694745,"system":true}
+{"type":"system","message":"Anshul ka baap joined the chat","timestamp":1763472700884,"system":true}
+{"type":"file","name":"Anshul ka baap","filename":"IMG_20251115_110833.jpg","storedName":"1763472706030-IMG_20251115_110833.jpg","url":"/uploads/1763472706030-IMG_20251115_110833.jpg","timestamp":1763472706273,"system":true}
+{"type":"file","name":"Anshul ka baap","filename":"IMG_20251115_110833.jpg","storedName":"1763472711081-IMG_20251115_110833.jpg","url":"/uploads/1763472711081-IMG_20251115_110833.jpg","timestamp":1763472711309,"system":true}
+{"type":"msg","name":"Anshul ka baap","color":"#ffc107","message":"?","timestamp":1763472718252}
+{"type":"system","message":"devansh ka papa joined the chat","timestamp":1763472747190,"system":true}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"ok to for some reason video download karni padti h","timestamp":1763472797867}
+{"type":"msg","name":"Anshul ka baap","color":"#ffc107","message":"Kuch aur","timestamp":1763472798249}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"hmm mai bolra tha ki","timestamp":1763472804598}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"front end - devansh","timestamp":1763472813749}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"jeevan ji aap kya batayenge","timestamp":1763472846897}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"server.js bata dega","timestamp":1763472866670}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"hello","timestamp":1763472888989}
+{"type":"msg","name":"Anshul ka baap","color":"#ffc107","message":"Aur aman apni chaddi gili krdeya😂😂","timestamp":1763472890720}
+{"type":"msg","name":"jeevan","color":"#ff5722","message":"han bata dunga","timestamp":1763472891678}
+{"type":"msg","name":"jeevan","color":"#ff5722","message":"tu file bhej","timestamp":1763472897784}
+{"type":"msg","name":"jeevan","color":"#ff5722","message":"de","timestamp":1763472903189}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"theek h to mai codespaces ke bare me bata dunga","timestamp":1763472912178}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"aur aman bhaiya","timestamp":1763472917558}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"wo kya batayenge","timestamp":1763472922932}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"chalo tab mai server band karra","timestamp":1763472953948}
+{"type":"msg","name":"Anshul ka baap","color":"#ffc107","message":"✊🌚🌚🌚","timestamp":1763472955791}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"devansh bete","timestamp":1763472965677}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"front end ki files bhej ra hu","timestamp":1763472974769}
+{"type":"msg","name":"Anshul ka baap","color":"#ffc107","message":"Anshul my child","timestamp":1763472979555}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"terko hi samjhani h","timestamp":1763472980191}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"7 files h theek h","timestamp":1763472987859}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"3 html , 2 css aur 2 js","timestamp":1763473012076}
+{"type":"msg","name":"Anshul ka baap","color":"#ffc107","message":"Kyu bhi i my out ...t","timestamp":1763473016308}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"oye bhosde","timestamp":1763473024617}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"ye front end ki wajah se hi bakchodi hori thi itni der se","timestamp":1763473041636}
+{"type":"msg","name":"Anshul ka baap","color":"#ffc107","message":"Abe aman ko bula bol itna ni marvana","timestamp":1763473056909}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"warna core program to asan h","timestamp":1763473060245}
+{"type":"msg","name":"Anshul ka baap","color":"#ffc107","message":"Abe asan jayega no worry","timestamp":1763473087667}
+{"type":"msg","name":"jeevan","color":"#ff5722","message":"tu server.js bhej mujhe","timestamp":1763473106027}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"asan ka mujhe pata ni par itna mai sure hu ki mam tujhse frontend k bare me to jarur poochegi","timestamp":1763473132958}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"ok jeevan ji","timestamp":1763473136249}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"chalo be mai server band karra","timestamp":1763473148208}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"kisi ko kuch bolna h to jaldi bolo","timestamp":1763473158052}
+{"type":"file","name":"Anshul ka baap","filename":"Screenshot_20251028_065220.jpg","storedName":"1763473182320-Screenshot_20251028_065220.jpg","url":"/uploads/1763473182320-Screenshot_20251028_065220.jpg","timestamp":1763473182435,"system":true}
+{"type":"file","name":"Anshul ka baap","filename":"Screenshot_20251028_065220.jpg","storedName":"1763473182442-Screenshot_20251028_065220.jpg","url":"/uploads/1763473182442-Screenshot_20251028_065220.jpg","timestamp":1763473182541,"system":true}
+{"type":"msg","name":"Anshul ka baap","color":"#ffc107","message":"🌹🌹🌹","timestamp":1763473207727}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"bhool mat ki ye chats yahi rehne wali h","timestamp":1763473227167}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"😈😈😈","timestamp":1763473238307}
+{"type":"msg","name":"Anshul ka baap","color":"#ffc107","message":"😏❣️❣️","timestamp":1763473243144}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"mai to dikha dunga mam ko","timestamp":1763473247527}
+{"type":"msg","name":"jeevan","color":"#ff5722","message":"kya","timestamp":1763473259140}
+{"type":"msg","name":"Anshul ka baap","color":"#ffc107","message":"Aur ye naam bhi dikh jayega phir","timestamp":1763473261863}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"ye photu bhejra mam ki","timestamp":1763473271087}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"toh","timestamp":1763473276555}
+{"type":"msg","name":"Anshul ka baap","color":"#ffc107","message":"Apni chut dekhega anshul","timestamp":1763473280843}
+{"type":"msg","name":"jeevan","color":"#ff5722","message":"vooohoo","timestamp":1763473290900}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"iski gaand to mai marunga kal jab mai ye messages manipulate kar dunga","timestamp":1763473309095}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"mai ko dikhaunga dekho mam devansh aapko gali dera tha kal","timestamp":1763473329827}
+{"type":"msg","name":"Anshul ka baap","color":"#ffc107","message":"Bhej de mei toh boldunga mam apke bday pe lagaunga 🌹❣️","timestamp":1763473333920}
+{"type":"system","message":"Anshul ka baap left the chat","timestamp":1763473335230,"system":true}
+{"type":"msg","name":"devansh ka papa","color":"#4caf50","message":"chalo be mai band karra ab server waise hi limited time k lie h","timestamp":1763473354046}
